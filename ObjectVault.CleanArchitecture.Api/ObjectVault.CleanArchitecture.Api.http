@@ -1,0 +1,39 @@
+@ObjectVault.CleanArchitecture.Api_HostAddress = http://localhost:5002
+
+GET {{ObjectVault.CleanArchitecture.Api_HostAddress}}/objects
+Accept: application/json
+
+###
+
+POST {{ObjectVault.CleanArchitecture.Api_HostAddress}}/objects
+Content-Type: application/json
+
+{
+  "name": "Apple MacBook Pro 16",
+  "data": {
+    "year": 2019,
+    "price": 1849.99,
+    "CPU model": "Intel Core i9",
+    "Hard disk size": "1 TB"
+  }
+}
+
+###
+
+PUT {{ObjectVault.CleanArchitecture.Api_HostAddress}}/objects/{{id}}
+Content-Type: application/json
+
+{
+  "name": "Apple MacBook Pro 16 (2019)",
+  "data": {
+    "year": 2019,
+    "price": 2049.99
+  }
+}
+
+###
+
+DELETE {{ObjectVault.CleanArchitecture.Api_HostAddress}}/objects/{{id}}
+Accept: application/json
+
+###
